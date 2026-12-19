@@ -1,14 +1,55 @@
-CUTE LUFFY — LITTLE CAPTAIN
-Original fan-made playground, built with HTML, CSS, Canvas and vanilla JavaScript.
 
-RUN LOCALLY
-1. Extract this ZIP.
-2. Open index.html in your browser, or use VS Code Live Server.
-3. Move the cursor, drag the straw hat or tap the captain. Use the action buttons.
-4. Toggle sound to hear original synthesised chimes.
+# 👒 Cute Luffy — Little Captain
 
-FILES
-index.html — layout and controls
-style.css — responsive interface and scenery
-script.js — character artwork, pointer tracking, hat dragging, expressions, stats and audio
-No dependencies, internet access or backend required.
+An interactive, anime-inspired fan-made web application built using HTML, CSS, Canvas API, and vanilla JavaScript.
+
+## ✨ Features
+
+- Cursor-tracking eyes and automatic blinking
+- Interactive and animated character expressions
+- Draggable straw hat
+- Feeding, petting, and tickling interactions
+- Friendship and fullness tracking
+- Floating emoji animations
+- Original sound effects with audio toggle
+- Responsive design for desktop and mobile
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- Canvas API
+- Web Audio API
+
+## 🚀 Getting Started
+
+1. Clone the repository:
+
+   git clone https://github.com/PREMchitalkar/Cute-Luffy.git
+
+2. Open the project folder in VS Code.
+3. Launch index.html using Live Server or any modern browser.
+4. Enjoy interacting with the little captain!
+
+## 📂 Project Structure
+
+    Cute-Luffy/
+    ├── index.html
+    ├── style.css
+    ├── script.js
+    └── README.md
+
+## 🌐 Deployment
+
+This project is designed for deployment using GitHub Pages.
+
+## 👨‍💻 Developer
+
+**Prem Chitalkar**
+
+GitHub: https://github.com/PREMchitalkar
+
+## 📌 Disclaimer
+
+This is an unofficial, non-commercial fan-made project inspired by One Piece. The character belongs to its respective copyright holders. The interface, implementation, and sound effects are independently created.

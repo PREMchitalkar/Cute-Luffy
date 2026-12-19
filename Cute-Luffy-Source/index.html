@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff8e9">
+<meta name="description" content="Meet your tiny straw-hat captain in an interactive, original fan playground.">
+<title>Cute Luffy — Little Captain</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="./"><span class="brand-icon">☀</span> Little Captain</a><button class="sound" id="sound" aria-pressed="false" aria-label="Toggle sound">♪ <span>Sound off</span></button></header>
+<main>
+<section class="intro"><div class="small">THE STRAW-HAT PLAYGROUND</div><h1>Hey, <em>nakama!</em></h1><p>A little pirate, a big appetite, and you.</p></section>
+<div class="playground">
+<section class="scene" id="scene" aria-label="Interactive chibi pirate playground">
+<div class="sky-decor cloud c1"></div><div class="sky-decor cloud c2"></div><div class="sun"></div>
+<div class="sea"></div><div class="island i1"></div><div class="island i2"></div>
+<div class="speech" id="speech" aria-live="polite">Let's go on an adventure! <span>✦</span></div>
+<div class="stage"><canvas id="captain" width="480" height="440" role="img" aria-label="Cute animated straw-hat pirate with moving eyes. Use the controls to interact."></canvas><button class="hat-hint" id="hatReset" title="Reset the straw hat">↻ Reset hat</button></div>
+<div class="scene-hint"><span>✥</span> Move your cursor · Drag the hat · Tap the captain</div>
+</section>
+<aside class="panel">
+<div class="panel-top"><div><div class="small">YOUR LITTLE CAPTAIN</div><h2>Play time!</h2></div><div class="status"><i></i><span id="mood">Happy</span></div></div>
+<div class="stat"><div><span>Friendship</span><strong id="friendValue">25%</strong></div><div class="meter"><div id="friendBar"></div></div></div>
+<div class="stat appetite"><div><span>Fullness</span><strong id="foodValue">20%</strong></div><div class="meter"><div id="foodBar"></div></div></div>
+<div class="actions">
+<button data-action="feed"><span class="action-icon coral">🍖</span><span><b>Feed him</b><small>His favorite snack</small></span><span class="plus">+</span></button>
+<button data-action="pat"><span class="action-icon pink">♡</span><span><b>Pat his head</b><small>A little affection</small></span><span class="plus">+</span></button>
+<button data-action="tickle"><span class="action-icon yellow">✧</span><span><b>Tickle him</b><small>Watch him giggle</small></span><span class="plus">+</span></button>
+<button data-action="adventure"><span class="action-icon blue">⚓</span><span><b>Set sail</b><small>Time for adventure</small></span><span class="plus">+</span></button>
+</div>
+<div class="panel-bottom"><span>🍖 <b id="snackCount">0</b> snacks shared</span><button class="plain" id="reset">Start over</button></div>
+</aside>
+</div>
+</main>
+<footer>Made for the joy of adventure. <span>·</span> An original fan-made playground.</footer>
+<script src="script.js"></script>
+</body>
+</html>
